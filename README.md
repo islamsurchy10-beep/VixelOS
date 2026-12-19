@@ -15,9 +15,9 @@
 
 Vixel OS running natively on the **Samsung Galaxy A14 (`SM-A145P`)**:
 
-![Vixel OS Home Screen on Bare Metal](vixel-os-bare-metal.jpg)
-![Vixel OS UI Preview 2](vixel-os-ui-2.jpg)
-![Vixel OS UI Preview 3](vixel-os-ui-3.jpg)
+![Vixel OS Home Screen on Bare Metal](https://raw.githubusercontent.com/islamsurchy10-beep/VixelOS/main/vixel-os-bare-metal.jpg)
+![Vixel OS UI Preview 2](https://raw.githubusercontent.com/islamsurchy10-beep/VixelOS/main/vixel-os-ui-2.jpg)
+![Vixel OS UI Preview 3](https://raw.githubusercontent.com/islamsurchy10-beep/VixelOS/main/vixel-os-ui-3.jpg)
 
 ---
 
