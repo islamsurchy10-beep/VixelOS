@@ -11,11 +11,13 @@
 
 ---
 
-## First Bare-Metal Boot — Real Hardware (`SM-A145P`)
+## First Bare-Metal Boot & UI Previews (`SM-A145P`)
 
 Vixel OS running natively on the **Samsung Galaxy A14 (`SM-A145P`)**:
 
-![Vixel OS running on bare metal hardware](vixel-os-bare-metal.jpg)
+![Vixel OS Home Screen on Bare Metal](vixel-os-bare-metal.jpg)
+![Vixel OS UI Preview 2](vixel-os-ui-2.jpg)
+![Vixel OS UI Preview 3](vixel-os-ui-3.jpg)
 
 ---
 
